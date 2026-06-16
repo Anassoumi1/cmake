@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/main_ex.dir/main.cpp.o -o bin/main_ex  modules/hello/libhello_lib.a modules/math/libmath_lib.a modules/utils/libutils_lib.a 

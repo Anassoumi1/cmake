@@ -1,0 +1,12 @@
+/home/anas_ubuntu/personal/testCmake/build/CMakeFiles/main_ex.dir
+/home/anas_ubuntu/personal/testCmake/build/CMakeFiles/edit_cache.dir
+/home/anas_ubuntu/personal/testCmake/build/CMakeFiles/rebuild_cache.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/hello/CMakeFiles/hello_lib.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/hello/CMakeFiles/edit_cache.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/hello/CMakeFiles/rebuild_cache.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/math/CMakeFiles/math_lib.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/math/CMakeFiles/edit_cache.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/math/CMakeFiles/rebuild_cache.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/utils/CMakeFiles/utils_lib.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/utils/CMakeFiles/edit_cache.dir
+/home/anas_ubuntu/personal/testCmake/build/modules/utils/CMakeFiles/rebuild_cache.dir
